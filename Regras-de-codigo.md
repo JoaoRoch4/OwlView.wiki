@@ -9,7 +9,7 @@
 - O PCH nunca contém um header do projeto.
 - Arquivo novo entra sozinho num bloco unity no próximo configure; os membros se editam no lugar.
 - **Nunca grave em disco na thread da GUI**: use o `StateFile`.
-- Lógica nova vem com um teste Qt Test, e recurso de interface com um teste pela tela ([Testes](Testes.md)).
+- Lógica nova vem com um teste Qt Test, e recurso de interface com um teste pela tela ([Testes](Testes)).
 
 ## QML fortemente tipado
 

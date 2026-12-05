@@ -1,9 +1,9 @@
 **Media Player**
 
-- [Início](Home.md)
-- [Compilando](Compilando.md)
-- [Arquitetura](Arquitetura.md)
-- [Testes](Testes.md)
-- [Image Board Helper](Image-Board-Helper.md)
-- [Ponte de debug](Ponte-de-debug.md)
-- [Regras de código](Regras-de-codigo.md)
+- [Início](Home)
+- [Compilando](Compilando)
+- [Arquitetura](Arquitetura)
+- [Testes](Testes)
+- [Image Board Helper](Image-Board-Helper)
+- [Ponte de debug](Ponte-de-debug)
+- [Regras de código](Regras-de-codigo)
